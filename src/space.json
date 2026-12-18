@@ -1,0 +1,8 @@
+{
+  "description": "先记录孩子的小疑问，之后接到周末探究游戏，并收藏探究过程和作品以便回顾。",
+  "entry": "client/dist/index.html",
+  "name": "孩子探究空间",
+  "platformVersion": 33,
+  "runtime": "typescript",
+  "slug": "hai-zi-tan-jiu-kong-jian"
+}

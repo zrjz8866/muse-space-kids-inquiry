@@ -1,0 +1,81 @@
+@import url('https://fonts.googleapis.com/css2?family=ZCOOL+KuaiLe&display=swap');
+@import "tailwindcss";
+@import "tailwindcss-safe-area";
+
+@theme {
+  --text-xs: 12px;
+  --text-xs--line-height: 16px;
+  --text-sm: 14px;
+  --text-sm--line-height: 20px;
+  --text-base: 16px;
+  --text-base--line-height: 24px;
+  --text-lg: 18px;
+  --text-lg--line-height: 28px;
+  --text-xl: 20px;
+  --text-xl--line-height: 28px;
+  --text-2xl: 24px;
+  --text-2xl--line-height: 32px;
+  --text-3xl: 30px;
+  --text-3xl--line-height: 36px;
+}
+
+:root {
+  color-scheme: light dark;
+  --bg: #eef4ff;
+  --surface: #ffffff;
+  --text: #1e293b;
+  --dim: #64748b;
+  --border: #dbe6f7;
+  --accent: #1d4ed8;
+  --on-accent: #ffffff;
+  --coral: #f97316;
+  --mint: #10b981;
+  --sun: #f59e0b;
+  --dot: #c7dbfa;
+  --radius: 16px;
+  --space-surface: var(--surface);
+  --space-surface-alt: var(--surface);
+  --space-muted: var(--dim);
+  --space-border: var(--border);
+  --space-accent: var(--accent);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #0d1526;
+    --surface: #16213a;
+    --text: #e8eefb;
+    --dim: #93a5c4;
+    --border: #26355a;
+    --accent: #60a5fa;
+    --on-accent: #0d1526;
+    --dot: #1e2c4d;
+  }
+}
+
+@layer base {
+  button, [role="button"], select, summary, input:not([type="checkbox"], [type="radio"]) {
+    min-height: 2.25rem;
+  }
+  body {
+    background-color: var(--bg);
+    background-image: radial-gradient(var(--dot) 1.4px, transparent 1.4px);
+    background-size: 22px 22px;
+  }
+}
+
+.font-hand {
+  font-family: "ZCOOL KuaiLe", "PingFang SC", "Microsoft YaHei", sans-serif;
+  letter-spacing: 0.02em;
+}
+
+.note-yellow { background: #fef3c7; color: #713f12; }
+.note-mint { background: #d1fae5; color: #064e3b; }
+.note-sky { background: #dbeafe; color: #1e3a8a; }
+.note-peach { background: #ffe4d6; color: #7c2d12; }
+@media (prefers-color-scheme: dark) {
+  .note-yellow { background: #4a3a10; color: #fde68a; }
+  .note-mint { background: #0b3d2e; color: #a7f3d0; }
+  .note-sky { background: #1e3a5f; color: #bfdbfe; }
+  .note-peach { background: #4d2a16; color: #fed7aa; }
+}

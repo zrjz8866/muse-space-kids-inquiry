@@ -1,0 +1,15 @@
+{
+  "spec": "1",
+  "name": "孩子探究空间",
+  "version": "1.0.0",
+  "category": "学习",
+  "tags": [
+    "亲子",
+    "探究",
+    "周末活动",
+    "记录"
+  ],
+  "summary": "记下孩子的小疑问，周末变探究游戏，收藏过程与作品。",
+  "requiredApps": [],
+  "cover": "screenshots/01.png"
+}
